@@ -1,6 +1,19 @@
 table{
 	margin: 10px;
 }
-th, td{
+table th, td{
 	padding: 10px 15px;	
+}
+h1{
+	text-align: center;
+}
+button{
+	padding: 10px;
+	border-radius: 10px;
+	margin: 10px;
+}
+
+input{
+	margin: 5px;
+	padding: 10px 12px;
 }
