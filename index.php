@@ -26,7 +26,6 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
 		exit();
 	} catch(PDOException $e){
 		error_log($e->getMessage());
-		die($e);
 	}
 }
 }
